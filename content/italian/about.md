@@ -5,7 +5,7 @@ image : "https://res.cloudinary.com/dario-caricchio/image/upload/v1621548143/bac
 button:
   enable : true
   label : "SCARICA IL MIO CV"
-  link : "https://drive.google.com/file/d/1xgmzEdqwv252IXWzuK0T2-n_-ufv5a29/view?usp=drive_link"
+  link : "https://drive.google.com/file/d/1FAXcf1R-_53OHWzNr__6p77LxFA-O7e0/view?usp=sharing"
 
 ########################### Experience ##############################
 experience:
@@ -15,8 +15,15 @@ experience:
 
     # experience item loop
     - name : "Funzionario Informatico"
+      company : "Ministero della Giustizia"
+      duration : "17/04/2026 – In Corso"
+      content : '► **Governance tecnica e Cloud-Native**: Definizione dell''**architettura** e delle **linee guida strategiche** per la transizione cloud-native (**microservizi** su **Red Hat OpenShift**) dei sistemi critici dell''**Area Penale**.<br>
+      ► **Coordinamento fornitori e DevOps**: Coordinamento dei principali partner tecnologici e system integrator per promuovere pratiche **DevOps** e progettare soluzioni scalabili di **storage**, **sicurezza** e **retention degli audit log**.<br>
+      ► **Infrastruttura dati e sicurezza**: Progettazione di architetture di **archiviazione a freddo** (**Cold Storage**/**S3**), **policy di retention** e **backup cloud-native** dei log di audit nel rispetto del **GDPR**.'
+
+    - name : "Funzionario Informatico"
       company : "Regione Calabria"
-      duration : "05/08/2025 – In Corso"
+      duration : "05/08/2025 – 16/04/2026"
       content : '► Definizione delle principali **strategie** per la Regione Calabria in materia di **Sicurezza**, **IA** e molti altri ambiti.<br>
       ► Collaborare con i partner della Regione Calabria per accelerare e migliorare la **Transizione Digitale** in tutta la regione.'
 

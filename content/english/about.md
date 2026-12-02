@@ -5,7 +5,7 @@ image : "https://res.cloudinary.com/dario-caricchio/image/upload/v1621548143/bac
 button:
   enable : true
   label : "DOWNLOAD MY RESUME"
-  link : "https://drive.google.com/file/d/1aBLJrAZnhs3x10c0sE_20GR8kyzzWCaS/view?usp=drive_link"
+  link : "https://drive.google.com/file/d/1J78w-1hTsyoB08UDK7bwhD0aEvRFrA_0/view?usp=sharing"
 
 ########################### Experience ##############################
 experience:
@@ -14,9 +14,16 @@ experience:
   experience_list:
 
     # experience item loop
-    - name : "Information Technology Officers"
+    - name : "Information Technology Officer"
+      company : "Italy's Ministry of Justice"
+      duration : "17/04/2026 – Ongoing"
+      content : '► **Technical Governance & Cloud-Native Transition**: Defining architecture and strategic guidelines for the cloud-native modernization (**microservices** on **Red Hat OpenShift**) of mission-critical **Criminal Justice** systems.<br>
+      ► **Vendor & DevOps Management**: Coordinating key technology partners and system integrators to drive **DevOps** practices and design scalable solutions for **data storage**, **security**, and **audit log retention**.<br>
+      ► **Data Architecture & Security**: Architecting cold storage (**Cold Storage**/**S3**-compatible **COS**), **retention policies**, and **cloud-native backups** of audit logs in compliance with **GDPR**.'
+
+    - name : "Information Technology Officer"
       company : "Regione Calabria"
-      duration : "05/08/2025 – Ongoing"
+      duration : "05/08/2025 – 16/04/2026"
       content : "► Defining main **strategies** for Regione Calabria in **Security**, **AI** and many other fields.<br>
       ► Collaborating with Regione Calabria's partners to accelerate and improve the **Digital Transition** throughout the region."
 
