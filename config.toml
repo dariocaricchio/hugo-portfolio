@@ -111,10 +111,8 @@ contentDir = "content/english"
 weight = 1
 home = "Home"
 # copyright
-copyright = "Copyright &copy; Dario Caricchio 2024"
-
-
-################# English navigation ##################
+# Nel Nuovo Tema Hugo:
+# {{ now.Year }} è interpolato in fase di build; purtroppo non va in config.toml, quindi lo mettiamo qui tramite partial.
 
 # main menu
 [[Languages.en.menu.main]]
@@ -166,8 +164,8 @@ contentDir = "content/italian"
 weight = 2
 home = "Home"
 # copyright
-copyright = "Copyright &copy; Dario Caricchio 2024"
-
+# Nel Nuovo Tema Hugo:
+# {{ now.Year }} è interpolato in fase di build; purtroppo non va in config.toml, quindi lo mettiamo qui tramite partial.
 
 ################# Italian navigation ##################
 
